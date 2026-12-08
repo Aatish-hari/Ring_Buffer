@@ -77,7 +77,7 @@ consumer.join();
 
 > **Important:** `SPSC_Ring_Buffer` is only safe with **exactly one producer thread** (calls `push_back`) and **exactly one consumer thread** (calls `pop_front`). Multiple producers or multiple consumers are a data race.
 
-## API
+## Methods
 
 Both classes share the same core interface.
 
@@ -110,12 +110,6 @@ g++ -std=c++17 -O2 -Wall -Wextra -pthread -Iinclude test/test_ring_buffers.cpp -
 ./test_ring_buffers
 ```
 
-Expected output:
-
-```
-All test case passed
-```
-
 ### Benchmark
 
 ```bash
@@ -143,7 +137,7 @@ Latency / msg:   10.1669 ns
 
 | CPU | Environment | Compiler | Throughput | Latency / msg |
 |-----|-------------|----------|------------|---------------|
-| Intel Core i5-12450H (6 cores / 12 threads) | WSL2 (Linux on Windows) | _e.g. GCC 13 -O3_ | 98.4 M msg/s | 10.2 ns |
+| Intel Core i5-12450H (6 cores / 12 threads) | WSL2 (Linux on Windows) | GCC 13 -O3_ | 98.4 M msg/s | 10.2 ns |
 
 _Latency / msg is total time divided by message count (i.e. inverse throughput), not per-message round-trip latency._
 
