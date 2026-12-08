@@ -8,7 +8,7 @@
 int main(){
     
     rb::SPSC_Ring_Buffer<int, 1024> buffer;
-    constexpr int64_t count = 5'000'000;
+    constexpr std::int64_t count = 5'000'000;
 
     auto start = std::chrono::high_resolution_clock::now();
     std::thread producer([&](){
