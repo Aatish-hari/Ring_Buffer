@@ -137,7 +137,7 @@ Latency / msg:   10.1669 ns
 
 | CPU | Environment | Compiler | Throughput | Latency / msg |
 |-----|-------------|----------|------------|---------------|
-| Intel Core i5-12450H (6 cores / 12 threads) | WSL2 (Linux on Windows) | GCC 13 -O3_ | 98.4 M msg/s | 10.2 ns |
+| Intel Core i5-12450H (6 cores / 12 threads) | WSL2 (Linux on Windows) | GCC 13.3.0 -O3_ | 98.4 M msg/s | 10.2 ns |
 
 _Latency / msg is total time divided by message count (i.e. inverse throughput), not per-message round-trip latency._
 
